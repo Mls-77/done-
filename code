@@ -1,10 +1,18 @@
-import random
+import random  # подключаем модуль для случайного выбора
 
-a = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
+chars="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
 
-password = ""
+
+# строка со всеми символами, из которых будет создаваться пароль
+
+password=""
+# создаём пустую строку, сюда будем добавлять символы пароля
 
 for i in range(8):
-    password += random.choice(a)
+    # цикл повторяется 8 раз (длина пароля = 8 символов)
+    
+    password += random.choice(chars)
+    # выбираем случайный символ из chars и добавляем его к паролю
 
 print(password)
+# выводим готовый пароль
